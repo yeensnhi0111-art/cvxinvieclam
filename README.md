@@ -26,7 +26,7 @@
       display: flex;
       justify-content: center;
       padding: 36px 16px;
-      line-height: 1.65;
+      line-height: 1.6;
       min-height: 100vh;
       overflow-x: hidden;
     }
@@ -38,6 +38,7 @@
       border-radius: 14px;
       box-shadow: 0 10px 28px rgba(158, 86, 110, 0.1);
       display: flex;
+      align-items: stretch;
       overflow: hidden;
       border: 1px solid #f2dbe2;
     }
@@ -46,20 +47,29 @@
     .left-column {
       width: 35%;
       background-color: #f9dce4;
-      padding: 36px 26px;
+      padding: 34px 26px;
       color: #4a373e;
       border-right: 1.5px solid #f0c5d2;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .left-top-group {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
     }
 
     .avatar-box {
-      width: 118px;
-      height: 118px;
-      border-radius: 12px;
+      width: 164px;
+      height: 164px;
+      border-radius: 14px;
       overflow: hidden;
-      border: 3.5px solid #ffffff;
-      box-shadow: 0 4px 12px rgba(168, 82, 110, 0.16);
+      border: 4px solid #ffffff;
+      box-shadow: 0 5px 14px rgba(168, 82, 110, 0.18);
       background-color: #fcebf0;
-      margin-bottom: 24px;
     }
 
     .avatar-box img {
@@ -68,21 +78,13 @@
       object-fit: cover;
     }
 
-    .left-section {
-      margin-bottom: 26px;
-    }
-
-    .left-section:last-child {
-      margin-bottom: 0;
-    }
-
     .left-title {
       font-size: 13px;
       font-weight: 700;
       color: #9e415c;
       text-transform: uppercase;
       letter-spacing: 0.7px;
-      margin-bottom: 11px;
+      margin-bottom: 10px;
       padding-bottom: 5px;
       border-bottom: 2px solid #fff3c4;
       display: flex;
@@ -95,7 +97,7 @@
       border: 1px solid #f0c2d0;
       border-left: 3.5px solid #b84c6c;
       border-radius: 8px;
-      padding: 11px 13px;
+      padding: 10px 12px;
       font-size: 12.8px;
       font-weight: 600;
       color: #473239;
@@ -111,7 +113,7 @@
       font-weight: 700;
       padding: 6px 12px;
       border-radius: 8px;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
       letter-spacing: 0.2px;
     }
 
@@ -123,7 +125,7 @@
     }
 
     .contact-list li {
-      margin-bottom: 8px;
+      margin-bottom: 7px;
       word-break: break-word;
       display: flex;
       align-items: flex-start;
@@ -144,7 +146,7 @@
     .info-list li {
       position: relative;
       padding-left: 14px;
-      margin-bottom: 8px;
+      margin-bottom: 7px;
     }
 
     .info-list li::before {
@@ -163,26 +165,36 @@
       font-size: 13px;
       font-weight: 700;
       color: #9e415c;
-      margin-top: 12px;
-      margin-bottom: 7px;
+      margin-top: 10px;
+      margin-bottom: 6px;
       display: flex;
       align-items: center;
       gap: 6px;
     }
 
+    .left-note-box {
+      background-color: #fff8fa;
+      border: 1px solid #f0c2d0;
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 12.6px;
+      font-weight: 500;
+      color: #4a373e;
+    }
+
     /* CỘT BÊN PHẢI */
     .right-column {
       width: 65%;
-      padding: 38px 36px;
+      padding: 34px 36px;
       background-color: #ffffff;
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
-      gap: 24px;
+      justify-content: flex-start;
+      gap: 18px;
     }
 
     .header-block {
-      padding-bottom: 18px;
+      padding-bottom: 16px;
       border-bottom: 2px solid #f7dce4;
     }
 
@@ -195,8 +207,8 @@
 
     .header-role {
       display: inline-block;
-      margin-top: 7px;
-      margin-bottom: 11px;
+      margin-top: 6px;
+      margin-bottom: 9px;
       font-size: 13.5px;
       font-weight: 700;
       color: #9e415c;
@@ -207,25 +219,25 @@
     }
 
     .header-intro {
-      font-size: 13.5px;
+      font-size: 13.4px;
       font-weight: 500;
       color: #4a4346;
     }
 
     .right-section {
-      padding: 14px 16px;
+      padding: 13px 16px;
       border-radius: 10px;
       background-color: #fffcfd;
       border: 1px solid #f6e2e8;
     }
 
     .right-title {
-      font-size: 13.8px;
+      font-size: 13.5px;
       font-weight: 700;
       color: #9e415c;
       text-transform: uppercase;
       letter-spacing: 0.6px;
-      margin-bottom: 11px;
+      margin-bottom: 9px;
       padding-bottom: 5px;
       border-bottom: 1.5px solid #f7dce4;
       display: flex;
@@ -235,7 +247,7 @@
 
     .detail-list {
       list-style: none;
-      font-size: 13.4px;
+      font-size: 13.3px;
       font-weight: 500;
       color: #3d373a;
     }
@@ -243,7 +255,7 @@
     .detail-list li {
       position: relative;
       padding-left: 16px;
-      margin-bottom: 8px;
+      margin-bottom: 7px;
     }
 
     .detail-list li::before {
@@ -277,10 +289,12 @@
       }
       .right-column {
         padding: 26px 20px;
-        gap: 18px;
+        gap: 16px;
       }
       .avatar-box {
-        margin: 0 auto 20px auto;
+        width: 148px;
+        height: 148px;
+        margin: 0 auto;
       }
       .header-name {
         font-size: 22px;
@@ -305,39 +319,45 @@
   <div class="cv-container">
     <!-- CỘT TRÁI -->
     <aside class="left-column">
-      <div class="avatar-box">
-        <img src="MEITU_20260621_204322089.jpeg" alt="Ảnh đại diện Nguyễn Huỳnh Yến Nhi">
-      </div>
+      <div class="left-top-group">
+        <div class="avatar-box">
+          <img src="MEITU_20260621_204322089.jpeg" alt="Ảnh đại diện Nguyễn Huỳnh Yến Nhi">
+        </div>
 
-      <div class="left-section">
-        <h2 class="left-title">🎓 Học vấn</h2>
-        <div class="edu-badge-card">
-          Sinh viên trường Đại học Sư phạm Thành phố Hồ Chí Minh, Khoa Công Nghệ Thông Tin (2026-2030)
+        <div class="left-section">
+          <h2 class="left-title">🎓 Học vấn</h2>
+          <div class="edu-badge-card">
+            Sinh viên trường Đại học Sư phạm Thành phố Hồ Chí Minh, Khoa Công Nghệ Thông Tin (2026-2030)
+          </div>
+        </div>
+
+        <div class="left-section">
+          <h2 class="left-title">📞 Liên hệ</h2>
+          <ul class="contact-list">
+            <li><span>📱</span><span>SĐT/Zalo: 0375361308</span></li>
+            <li><span>✉️</span><span>Email: yeensnhi0111@gmail.com</span></li>
+            <li><span>📍</span><span>Địa chỉ: Xã Tân Vĩnh Lộc, TPHCM</span></li>
+          </ul>
+        </div>
+
+        <div class="left-section">
+          <h2 class="left-title">📌 Hình thức &amp; Phạm vi hỗ trợ</h2>
+          <ul class="info-list">
+            <li>Hỗ trợ trực tiếp tại lớp / trung tâm / nhóm nhỏ</li>
+            <li>Kèm bài, dò vở, hướng dẫn từng bước theo nhịp của từng bé</li>
+          </ul>
+
+          <p class="sub-group-title">🎒 Học sinh lớp 1 – 5:</p>
+          <ul class="info-list">
+            <li>Củng cố kiến thức Toán &amp; Tiếng Việt cơ bản</li>
+            <li>Rèn thói quen làm bài gọn gàng, đúng giờ</li>
+            <li>Giữ nhịp tập trung và tạo sự thoải mái khi học</li>
+          </ul>
         </div>
       </div>
 
-      <div class="left-section">
-        <h2 class="left-title">📞 Liên hệ</h2>
-        <ul class="contact-list">
-          <li><span>📱</span><span>SĐT/Zalo: 0375361308</span></li>
-          <li><span>✉️</span><span>Email: yeensnhi0111@gmail.com</span></li>
-          <li><span>📍</span><span>Địa chỉ: Xã Tân Vĩnh Lộc, TPHCM</span></li>
-        </ul>
-      </div>
-
-      <div class="left-section">
-        <h2 class="left-title">📌 Hình thức &amp; Phạm vi hỗ trợ</h2>
-        <ul class="info-list">
-          <li>Hỗ trợ trực tiếp tại lớp / trung tâm / nhóm nhỏ</li>
-          <li>Kèm bài, dò vở, hướng dẫn từng bước theo nhịp của từng bé</li>
-        </ul>
-
-        <p class="sub-group-title">🎒 Học sinh lớp 1 – 5:</p>
-        <ul class="info-list">
-          <li>Củng cố kiến thức Toán &amp; Tiếng Việt cơ bản</li>
-          <li>Rèn thói quen làm bài gọn gàng, đúng giờ</li>
-          <li>Giữ nhịp tập trung và tạo sự thoải mái khi học</li>
-        </ul>
+      <div class="left-note-box">
+        <strong>Cam kết:</strong> Đúng giờ, trao đổi rõ ràng với giáo viên đứng lớp và phụ huynh về tiến độ của từng bé.
       </div>
     </aside>
 
