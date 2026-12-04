@@ -285,7 +285,7 @@
     <!-- CỘT TRÁI -->
     <aside class="left-column">
       <div class="avatar-box">
-        <img src="IMG_3060.jpeg" alt="Ảnh đại diện Nguyễn Huỳnh Yến Nhi">
+        <img src="MEITU_20260621_204322089.jpeg" alt="Ảnh đại diện Nguyễn Huỳnh Yến Nhi">
       </div>
 
       <div class="left-section">
