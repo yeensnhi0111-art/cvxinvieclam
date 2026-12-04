@@ -26,7 +26,7 @@
       display: flex;
       justify-content: center;
       padding: 36px 16px;
-      line-height: 1.6;
+      line-height: 1.65;
       min-height: 100vh;
       overflow-x: hidden;
     }
@@ -69,7 +69,7 @@
     }
 
     .left-section {
-      margin-bottom: 24px;
+      margin-bottom: 26px;
     }
 
     .left-section:last-child {
@@ -95,7 +95,7 @@
       border: 1px solid #f0c2d0;
       border-left: 3.5px solid #b84c6c;
       border-radius: 8px;
-      padding: 10px 12px;
+      padding: 11px 13px;
       font-size: 12.8px;
       font-weight: 600;
       color: #473239;
@@ -163,8 +163,8 @@
       font-size: 13px;
       font-weight: 700;
       color: #9e415c;
-      margin-top: 10px;
-      margin-bottom: 6px;
+      margin-top: 12px;
+      margin-bottom: 7px;
       display: flex;
       align-items: center;
       gap: 6px;
@@ -175,12 +175,15 @@
       width: 65%;
       padding: 38px 36px;
       background-color: #ffffff;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 24px;
     }
 
     .header-block {
       padding-bottom: 18px;
       border-bottom: 2px solid #f7dce4;
-      margin-bottom: 24px;
     }
 
     .header-name {
@@ -210,20 +213,19 @@
     }
 
     .right-section {
-      margin-bottom: 24px;
-    }
-
-    .right-section:last-child {
-      margin-bottom: 0;
+      padding: 14px 16px;
+      border-radius: 10px;
+      background-color: #fffcfd;
+      border: 1px solid #f6e2e8;
     }
 
     .right-title {
-      font-size: 14px;
+      font-size: 13.8px;
       font-weight: 700;
       color: #9e415c;
       text-transform: uppercase;
       letter-spacing: 0.6px;
-      margin-bottom: 12px;
+      margin-bottom: 11px;
       padding-bottom: 5px;
       border-bottom: 1.5px solid #f7dce4;
       display: flex;
@@ -233,7 +235,7 @@
 
     .detail-list {
       list-style: none;
-      font-size: 13.5px;
+      font-size: 13.4px;
       font-weight: 500;
       color: #3d373a;
     }
@@ -241,7 +243,7 @@
     .detail-list li {
       position: relative;
       padding-left: 16px;
-      margin-bottom: 9px;
+      margin-bottom: 8px;
     }
 
     .detail-list li::before {
@@ -275,6 +277,7 @@
       }
       .right-column {
         padding: 26px 20px;
+        gap: 18px;
       }
       .avatar-box {
         margin: 0 auto 20px auto;
@@ -358,11 +361,28 @@
       </section>
 
       <section class="right-section">
+        <h2 class="right-title">📝 Hỗ trợ rèn Toán &amp; Tiếng Việt cấp 1</h2>
+        <ul class="detail-list">
+          <li>Tiếng Việt: luyện đọc trơn, viết đúng chính tả, mở rộng vốn từ và đọc hiểu đoạn văn ngắn</li>
+          <li>Toán: ôn tập phép tính cơ bản, đặt tính rồi tính, rèn tính nhẩm và giải toán có lời văn</li>
+          <li>Kiểm tra vở bài tập, chỉ ra lỗi sai cụ thể để bé sửa lại ngay ngắn, có hệ thống</li>
+        </ul>
+      </section>
+
+      <section class="right-section">
         <h2 class="right-title">⭐ Thế mạnh hỗ trợ</h2>
         <ul class="detail-list">
-          <li>Yêu thương, dễ gần với trẻ em</li>
+          <li>Yêu thương, thân thiện, dễ gần với trẻ em</li>
           <li>Cẩn thận, đúng giờ, chủ động xem trước bài trước khi hỗ trợ lớp</li>
-          <li>Từng có kinh nghiệm chăm sóc các bé</li>
+          <li>Từng có kinh nghiệm chăm sóc trẻ em</li>
+        </ul>
+      </section>
+
+      <section class="right-section">
+        <h2 class="right-title">🕒 Thời gian &amp; Thái độ làm việc</h2>
+        <ul class="detail-list">
+          <li>Linh hoạt sắp xếp theo các khung giờ chiều/tối hoặc cuối tuần phù hợp lịch học và lịch lớp</li>
+          <li>Giữ tác phong nghiêm túc, trao đổi rõ ràng, minh bạch với giáo viên và phụ huynh</li>
         </ul>
       </section>
     </main>
