@@ -21,8 +21,8 @@
     }
 
     body {
-      background-color: #f3f5f8;
-      color: #2b3440;
+      background: linear-gradient(135deg, #fdf2f5 0%, #f5f7fa 55%, #fffaf0 100%);
+      color: #3b3236;
       display: flex;
       justify-content: center;
       padding: 36px 16px;
@@ -36,19 +36,19 @@
       max-width: 920px;
       background-color: #ffffff;
       border-radius: 14px;
-      box-shadow: 0 10px 28px rgba(27, 46, 75, 0.08);
+      box-shadow: 0 10px 28px rgba(158, 86, 110, 0.1);
       display: flex;
       overflow: hidden;
-      border: 1px solid #e1e7ef;
+      border: 1px solid #f2dbe2;
     }
 
-    /* CỘT BÊN TRÁI */
+    /* CỘT BÊN TRÁI - HỒNG PASTEL NHẸ NHÀNG */
     .left-column {
       width: 35%;
-      background-color: #eef3f8;
+      background-color: #f9dce4;
       padding: 36px 26px;
-      color: #2b3440;
-      border-right: 1px solid #dce4ee;
+      color: #4a373e;
+      border-right: 1.5px solid #f0c5d2;
     }
 
     .avatar-box {
@@ -56,9 +56,9 @@
       height: 118px;
       border-radius: 12px;
       overflow: hidden;
-      border: 3px solid #ffffff;
-      box-shadow: 0 4px 12px rgba(27, 46, 75, 0.12);
-      background-color: #dfe7f0;
+      border: 3.5px solid #ffffff;
+      box-shadow: 0 4px 12px rgba(168, 82, 110, 0.16);
+      background-color: #fcebf0;
       margin-bottom: 24px;
     }
 
@@ -79,17 +79,33 @@
     .left-title {
       font-size: 13px;
       font-weight: 700;
-      color: #1f3a5f;
+      color: #9e415c;
       text-transform: uppercase;
       letter-spacing: 0.7px;
       margin-bottom: 11px;
       padding-bottom: 5px;
-      border-bottom: 2px solid #c5d3e3;
+      border-bottom: 2px solid #fff3c4;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .edu-badge-card {
+      background-color: #fff8fa;
+      border: 1px solid #f0c2d0;
+      border-left: 3.5px solid #b84c6c;
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 12.8px;
+      font-weight: 600;
+      color: #473239;
     }
 
     .zalo-highlight {
-      display: inline-block;
-      background-color: #1f3a5f;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background-color: #b84c6c;
       color: #ffffff;
       font-size: 13px;
       font-weight: 700;
@@ -103,12 +119,15 @@
       list-style: none;
       font-size: 13px;
       font-weight: 500;
-      color: #334155;
+      color: #4a373e;
     }
 
     .contact-list li {
       margin-bottom: 8px;
       word-break: break-word;
+      display: flex;
+      align-items: flex-start;
+      gap: 7px;
     }
 
     .contact-list li:last-child {
@@ -119,7 +138,7 @@
       list-style: none;
       font-size: 13px;
       font-weight: 500;
-      color: #334155;
+      color: #4a373e;
     }
 
     .info-list li {
@@ -132,7 +151,7 @@
       content: "•";
       position: absolute;
       left: 0;
-      color: #1f3a5f;
+      color: #b84c6c;
       font-weight: 700;
     }
 
@@ -143,9 +162,12 @@
     .sub-group-title {
       font-size: 13px;
       font-weight: 700;
-      color: #1f3a5f;
+      color: #9e415c;
       margin-top: 10px;
       margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
     }
 
     /* CỘT BÊN PHẢI */
@@ -157,41 +179,34 @@
 
     .header-block {
       padding-bottom: 18px;
-      border-bottom: 2px solid #e6ecf3;
+      border-bottom: 2px solid #f7dce4;
       margin-bottom: 24px;
     }
 
     .header-name {
       font-size: 26px;
       font-weight: 700;
-      color: #182c47;
+      color: #9e415c;
       letter-spacing: 0.3px;
     }
 
     .header-role {
       display: inline-block;
-      margin-top: 6px;
-      margin-bottom: 10px;
+      margin-top: 7px;
+      margin-bottom: 11px;
       font-size: 13.5px;
       font-weight: 700;
-      color: #264e86;
-      background-color: #eef4fb;
+      color: #9e415c;
+      background-color: #fdf0f4;
       padding: 4px 12px;
       border-radius: 6px;
-      border-left: 3px solid #264e86;
-    }
-
-    .header-education {
-      font-size: 13px;
-      font-weight: 700;
-      color: #1f3a5f;
-      margin-bottom: 8px;
+      border-left: 3.5px solid #c96482;
     }
 
     .header-intro {
       font-size: 13.5px;
       font-weight: 500;
-      color: #3d4b5c;
+      color: #4a4346;
     }
 
     .right-section {
@@ -205,19 +220,22 @@
     .right-title {
       font-size: 14px;
       font-weight: 700;
-      color: #182c47;
+      color: #9e415c;
       text-transform: uppercase;
       letter-spacing: 0.6px;
       margin-bottom: 12px;
       padding-bottom: 5px;
-      border-bottom: 1.5px solid #e6ecf3;
+      border-bottom: 1.5px solid #f7dce4;
+      display: flex;
+      align-items: center;
+      gap: 8px;
     }
 
     .detail-list {
       list-style: none;
       font-size: 13.5px;
       font-weight: 500;
-      color: #334155;
+      color: #3d373a;
     }
 
     .detail-list li {
@@ -230,7 +248,7 @@
       content: "•";
       position: absolute;
       left: 0;
-      color: #264e86;
+      color: #c96482;
       font-weight: 700;
     }
 
@@ -253,7 +271,7 @@
       }
       .left-column {
         padding: 26px 20px;
-        border-bottom: 1px solid #dce4ee;
+        border-bottom: 1.5px solid #f0c5d2;
       }
       .right-column {
         padding: 26px 20px;
@@ -289,22 +307,29 @@
       </div>
 
       <div class="left-section">
-        <h2 class="left-title">Liên hệ</h2>
+        <h2 class="left-title">🎓 Học vấn</h2>
+        <div class="edu-badge-card">
+          Sinh viên trường Đại học Sư phạm Thành phố Hồ Chí Minh, Khoa Công Nghệ Thông Tin (2026-2030)
+        </div>
+      </div>
+
+      <div class="left-section">
+        <h2 class="left-title">📞 Liên hệ</h2>
         <ul class="contact-list">
-          <li>SĐT/Zalo: 0375361308</li>
-          <li>Email: yeensnhi0111@gmail.com</li>
-          <li>Địa chỉ: Xã Tân Vĩnh Lộc, TPHCM</li>
+          <li><span>📱</span><span>SĐT/Zalo: 0375361308</span></li>
+          <li><span>✉️</span><span>Email: yeensnhi0111@gmail.com</span></li>
+          <li><span>📍</span><span>Địa chỉ: Xã Tân Vĩnh Lộc, TPHCM</span></li>
         </ul>
       </div>
 
       <div class="left-section">
-        <h2 class="left-title">Hình thức &amp; Phạm vi hỗ trợ</h2>
+        <h2 class="left-title">📌 Hình thức &amp; Phạm vi hỗ trợ</h2>
         <ul class="info-list">
           <li>Hỗ trợ trực tiếp tại lớp / trung tâm / nhóm nhỏ</li>
           <li>Kèm bài, dò vở, hướng dẫn từng bước theo nhịp của từng bé</li>
         </ul>
 
-        <p class="sub-group-title">Học sinh lớp 1 – 5:</p>
+        <p class="sub-group-title">🎒 Học sinh lớp 1 – 5:</p>
         <ul class="info-list">
           <li>Củng cố kiến thức Toán &amp; Tiếng Việt cơ bản</li>
           <li>Rèn thói quen làm bài gọn gàng, đúng giờ</li>
@@ -317,15 +342,14 @@
     <main class="right-column">
       <header class="header-block">
         <h1 class="header-name">Nguyễn Huỳnh Yến Nhi</h1>
-        <p class="header-role">Trợ giảng Toán – Tiếng Việt cấp 1</p>
-        <p class="header-education">Sinh viên trường Đại học Sư phạm Thành phố Hồ Chí Minh, Khoa Công Nghệ Thông Tin (2026-2030)</p>
+        <p class="header-role">📚 Trợ giảng Toán – Tiếng Việt cấp 1</p>
         <p class="header-intro">
           Kiên nhẫn, nhẹ nhàng và tận tâm hỗ trợ các bé lớp 1–5 làm bài tập, rèn tính cẩn thận và tự tin hơn với Toán – Tiếng Việt mỗi ngày.
         </p>
       </header>
 
       <section class="right-section">
-        <h2 class="right-title">Cách đồng hành cùng bé</h2>
+        <h2 class="right-title">🌱 Cách đồng hành cùng bé</h2>
         <ul class="detail-list">
           <li>Nhắc nhở nhẹ nhàng, kiên nhẫn khi bé viết chậm, sai chính tả hoặc nhầm phép tính</li>
           <li>Gợi mở bằng câu hỏi thay vì làm hộ để bé tự tư duy và nhớ bài lâu hơn</li>
@@ -334,11 +358,11 @@
       </section>
 
       <section class="right-section">
-        <h2 class="right-title">Thế mạnh hỗ trợ</h2>
+        <h2 class="right-title">⭐ Thế mạnh hỗ trợ</h2>
         <ul class="detail-list">
-          <li>Yêu trẻ em, dễ gần với các bé</li>
+          <li>Yêu thương, dễ gần với trẻ em</li>
           <li>Cẩn thận, đúng giờ, chủ động xem trước bài trước khi hỗ trợ lớp</li>
-          <li>Từng có kinh nghiệm chăm sóc, đồng hành cùng các bé</li>
+          <li>Từng có kinh nghiệm chăm sóc các bé</li>
         </ul>
       </section>
     </main>
