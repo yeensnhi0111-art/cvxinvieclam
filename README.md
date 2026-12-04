@@ -63,12 +63,12 @@
     }
 
     .avatar-box {
-      width: 164px;
-      height: 164px;
-      border-radius: 14px;
+      width: 200px;
+      height: 200px;
+      border-radius: 16px;
       overflow: hidden;
-      border: 4px solid #ffffff;
-      box-shadow: 0 5px 14px rgba(168, 82, 110, 0.18);
+      border: 5px solid #ffffff;
+      box-shadow: 0 5px 14px rgba(168, 82, 110, 0.16);
       background-color: #fcebf0;
     }
 
@@ -292,8 +292,6 @@
         gap: 16px;
       }
       .avatar-box {
-        width: 148px;
-        height: 148px;
         margin: 0 auto;
       }
       .header-name {
@@ -383,7 +381,7 @@
       <section class="right-section">
         <h2 class="right-title">📝 Hỗ trợ rèn Toán &amp; Tiếng Việt cấp 1</h2>
         <ul class="detail-list">
-          <li>Tiếng Việt: luyện đọc trơn, viết đúng chính tả, mở rộng vốn từ và đọc hiểu đoạn văn ngắn</li>
+          <li>Tiếng Việt: luyện đọc trơn tru, viết đúng chính tả, mở rộng vốn từ và đọc hiểu đoạn văn ngắn</li>
           <li>Toán: ôn tập phép tính cơ bản, đặt tính rồi tính, rèn tính nhẩm và giải toán có lời văn</li>
           <li>Kiểm tra vở bài tập, chỉ ra lỗi sai cụ thể để bé sửa lại ngay ngắn, có hệ thống</li>
         </ul>
